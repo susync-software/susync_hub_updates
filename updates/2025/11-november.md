@@ -1,4 +1,4 @@
-# November 2024 Update
+# November 2025 Update
 
 ## New Features
 
